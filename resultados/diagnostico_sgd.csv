@@ -1,0 +1,5 @@
+,solver,acc_media,configs_com_colapso,folds_colapsados
+BOW,adam,0.7873611111111111,0,0
+BOW,sgd,0.7388888888888889,4,39
+TF-IDF,adam,0.78375,0,0
+TF-IDF,sgd,0.6323333333333333,11,104
